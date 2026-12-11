@@ -117,7 +117,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN','Y
 
 <div class="hero">
   <h1>タグ<span>設置確認</span>ツール</h1>
-  <p>サイトURLを入力すると、海外IPからの表示プレビューで設置状況を確認できます</p>
+  <p>サイトURLを入力すると、撮影サービスの表示プレビューで設置状況を確認できます</p>
 </div>
 
 <div class="main">
@@ -182,11 +182,11 @@ function renderCard(url, platform) {
       <div class="rurl"><a href="${url}" target="_blank">${url}</a></div>
     </div>
     <div class="rb">
-      <div class="ss-section-label"><i class="fa-solid fa-camera"></i>&nbsp;海外IPプレビュー <span style="font-weight:400;color:var(--text3);font-size:10px;margin-left:4px">米国サーバー経由</span></div>
+      <div class="ss-section-label"><i class="fa-solid fa-camera"></i>&nbsp;スクリーンショットプレビュー <span style="font-weight:400;color:var(--text3);font-size:10px;margin-left:4px">撮影地域未確認</span></div>
       <div class="ss-wrap" id="${ssId}"><i class="fa-solid fa-spinner fa-spin"></i>&nbsp;読み込み中...</div>
       <p class="ss-note">
         <i class="fa-solid fa-circle-info" style="margin-right:4px"></i>ZenLinkのポップアップが表示されていれば設置済みです。確認まで数秒かかります。<br>
-        ※ ZenLinkのポップアップ除外設定が使用されている場合は表示されないことがあります。実際のブラウザでの確認は <a href="https://www.browserling.com" target="_blank">Browserling</a> もご利用ください。
+        ※ バナーが表示されない場合でも、撮影地域や撮影条件、ポップアップ除外設定の影響が考えられるため、未設置とは断定できません。実際のブラウザでの確認は <a href="https://www.browserling.com" target="_blank">Browserling</a> もご利用ください。
       </p>
       ${colormeNote}
       <div class="contact-banner">
@@ -239,7 +239,7 @@ function renderCard(url, platform) {
     wrap.appendChild(img);
     const badge = document.createElement('div');
     badge.className = 'ss-badge';
-    badge.textContent = '米国サーバー経由';
+    badge.textContent = '撮影地域未確認';
     wrap.appendChild(badge);
   };
   img.onerror = () => {
